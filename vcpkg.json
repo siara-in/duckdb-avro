@@ -6,8 +6,8 @@
 		"registries": [
 			{
 				"kind": "git",
-				"repository": "https://github.com/duckdb/vcpkg-duckdb-ports",
-				"baseline": "02558971ebafdbaa697a0704a3ed7ba365cd5495",
+				"repository": "https://github.com/siara-in/vcpkg-duckdb-ports",
+				"baseline": "12b0dd06d11aa93f36138e7cf54000d896a40e43",
 				"packages": [
 					"vcpkg-cmake",
 					"avro-c"
